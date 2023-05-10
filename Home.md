@@ -19,8 +19,14 @@ Butelka Wody es un programa trabaja con archivos .csv de las fuentes de Madrid c
 //Poner el diagrama de flujo
 
 ## Modo de uso 
-Al comenzar el programa, el usuario se encontrará con el siguiente menú de cuatro opciones:
+Al comenzar el programa, el usuario se encontrará con el siguiente menú de cinco opciones:
+![Menú inicial](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Men%C3%BA%20de%20inicio.png)
 
+Si escoge la opción 'a', se le preguntará al usuario el nombre del archivo que pretende imprimir. 
+
+A continuación, se borra la pantalla y se imprime el nombre de dicho archivo y el propio archivo en forma de tabla. La pantalla queda pausada para que el usuario pueda leer la tabla.
+
+En cuanto el usuario toca una tecla, es redirigido al menú inicial de nuevo.
 
 ## Descripción de la programación
 
