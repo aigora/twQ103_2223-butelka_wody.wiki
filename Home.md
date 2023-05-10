@@ -22,7 +22,7 @@ Al comenzar el programa, el usuario se encontrará con el siguiente menú de cin
 
 ![Menú inicial](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Men%C3%BA%20de%20inicio.png)
 
-### Opción 'a'
+### Opción 'a'. Imprimir archivo
 
 Si escoge la opción 'a', se le preguntará al usuario el nombre del archivo que pretende imprimir. Con avisos si el pH no cumple con unas condiciones. 
 
@@ -34,7 +34,7 @@ A continuación, se borra la pantalla y se imprime el nombre de dicho archivo y 
 
 En cuanto el usuario toca una tecla, es redirigido al menú inicial de nuevo.
 
-### Opción 'b'
+### Opción 'b'. Comparar una o más tablas
 
 Si escoge la opción 'b', se pregunta al usuario el número de tablas que quiere comparar y posteriormente el nombre del fichero o los ficheros.
 
@@ -56,7 +56,7 @@ Tras escoger alguna de las opciones, se preguntará a cuál de los datos almacen
 
 ![Media pH](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Media%20pH.png)
 
-### Opción 'c'
+### Opción 'c'. Crear una nueva tabla
 
 Si la opción del menú principal ha sido 'c'. Se pregunta al usuario como pretende llamar a la nueva tabla de fuentes que quiera crear. Pide el año, el mes, el nombre y el número de fuentes que tiene el barrio. Después el programa te pide los datos de cada fuente: el pH, la conductividad, la turbidez y los coliformes. Cuando se termina de introducir la información de una fuente pasa a la siguiente hasta que se terminan de introducir los datos y el programa te imprime la tabla con avisos sobre el pH si no cumple unas condiciones estándar.
 
@@ -64,11 +64,17 @@ Si la opción del menú principal ha sido 'c'. Se pregunta al usuario como prete
 
 Cuando se termina de introducir la información de una fuente pasa a la siguiente hasta que se terminan de introducir los datos y el programa te imprime la tabla.
 
-### Opción 'd'
+### Opción 'd'. Instrucciones
 
 En caso de elegir la opción 'd' del menú principal, se imprimirá un pequeño menú de instrucciones. Las opciones 'a' y 'b' de este menú imprimirán en pantalla lo pedido. Si el usuario escoge la opción 'c', se volverá al menú de inicio.
 
-//IMAGEN
+![Instrucciones impresas](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Instrucciones%20impresas.png)
+
+### Opción 'e'. Salir
+
+Si el usuario escoge la opción 'e', se borrará la pantalla y se imprime en pantalla '¡Nos vemos!'. En cuanto el usuario presione cualquier tecla, el programa se cierra.
+
+
 
 ## Descripción de la programación
 
