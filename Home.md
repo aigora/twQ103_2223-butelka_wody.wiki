@@ -36,14 +36,18 @@ Si escoge la opción 'b', se pregunta al usuario el número de tablas que quiere
 
 ![Comparar tablas](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Comparar%20tablas.png)
 
-Luego, imprime las opciones estadísticas del programa.
-
-Si la opción del usuario había sido dos tablas.
+Luego, imprime las opciones estadísticas del programa. Si la opción del usuario había sido dos tablas.
 
 ![Comparar dos tablas](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Comparar%20dos%20tablas.png)
 
 Por el contrario, si ha escogido solo una tabla se ofrece las siguientes opciones.
 ![Comparar una tabla](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Comparar%20una%20tabla.png)
+
+//EXPLICAR CADA ESTADISTICA
+
+Si la opción del menú principal ha sido 'c'. Se pregunta al usuario como pretende llamar a la nueva tabla de fuentes que quiera crear. Pide el año, el mes, el nombre y el número de fuentes que tiene el barrio. Después el programa te pide los datos de cada fuente: el pH, la conductividad, la turbidez y los coliformes. Cuando se termina de introducir la información de una fuente, pasa a la siguiente.
+
+![Crear tabla](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Crear%20tabla.png)
 
 ## Descripción de la programación
 
