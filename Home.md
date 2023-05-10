@@ -41,9 +41,16 @@ Luego, imprime las opciones estadísticas del programa. Si la opción del usuari
 ![Comparar dos tablas](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Comparar%20dos%20tablas.png)
 
 Por el contrario, si ha escogido solo una tabla se ofrece las siguientes opciones.
+
 ![Comparar una tabla](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Comparar%20una%20tabla.png)
 
-//EXPLICAR CADA ESTADISTICA
+Tras escoger alguna de las opciones, se preguntará a cuál de los datos almacenados se quiere realizar lo pedido anteriormente (media, mediana, valor máximo, etc.).
+
+//IMAGEN
+
+ A continuación, se borrará la pantalla y se imprimirá lo pedido como se observa en la siguiente imagen.
+
+//IMAGEN 
 
 Si la opción del menú principal ha sido 'c'. Se pregunta al usuario como pretende llamar a la nueva tabla de fuentes que quiera crear. Pide el año, el mes, el nombre y el número de fuentes que tiene el barrio. Después el programa te pide los datos de cada fuente: el pH, la conductividad, la turbidez y los coliformes. Cuando se termina de introducir la información de una fuente pasa a la siguiente hasta que se terminan de introducir los datos y el programa te imprime la tabla con avisos sobre el pH si no cumple unas condiciones estándar.
 
