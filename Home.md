@@ -53,3 +53,27 @@ Cuando se termina de introducir la información de una fuente pasa a la siguient
 
 ## Descripción de la programación
 
+Entrando al programa, se crea con una estructura el logotipo de la marca junto con un menú de inicio, donde el usuario podrá elegir entre cinco posibles opciones.
+
+En primer lugar, el programa te da la opción de poder ver el fichero ya previamente creado, para ello se le pedirá al usuario el año, mes y barrio. En el momento en el que el fichero no tenga esa estructura como nombre, saltará un aviso de que no se ha podido abrir y nuevamente te volverá a llevar el programa a la página de inicio para que lo vuelvas a intentar. Si todo está bien introducido, el programa imprimirá los datos para ver con qué parámetros estamos trabajando. 
+
+Además de eso, el programa a la hora de leer el fichero e imprimirlo detectará si tiene un pH muy bajo o muy alto (a partir de la media de ese parámetro que habrá sido previamente almacenada en un vector), para que salte un aviso en esos casos como consejo para solucionar dicho problema en el barrio.
+
+Cuando escoges la opción de elegir cuantas tablas deseas comparar, si la opción elegida es ‘1’, el programa ejecutará una serie de estructuras, en donde se pedirá el nombre del fichero creado (es decir, el año, mes y barrio). 
+
+Una vez introducidos estos datos, se abrirá el fichero, y volverá a ejecutarse una nueva estructura de menú, en la que aparecerán distintas opciones a elegir (media, mediana, máximo valor, entre otras…). El switch case intervendrá aquí para que se lleven a cabo cualquiera de las opciones.
+
+Si la opción a consultar es la ‘a’, se realizará la media a partir de la estructura creada, y nuevamente se volverá a abrir un nuevo menú para consultar la media de los diferentes parámetros. Si se desea saber otra media, el programa le llevará nuevamente al inicio para volver a consultar así otras estadísticas.
+
+Si la elección ha sido ‘b’ o ‘c’ tendrá la misma estructura que ‘a’, es decir, se desempeñará la estructura de o bien calcular el valor máximo o la mediana, para después proceder a abrirse un nuevo menú para saber el valor del parámetro deseado.
+
+Si resulta ser la ‘d’ o la ‘e’, el programa ordenará el vector del parámetro preferido según desee el usuario (de mayor a menor o de menor a mayor). Para ello el programa vuelve a recurrir a una estructura (que ordena los parámetros según el orden que ha sido seleccionado), donde el switch case intervendrá para que se imprima una cosa u otra según la decisión del usuario.
+
+Si en lugar de pedir las estadísticas con una sola tabla, se selecciona la opción de que las compare con un segundo archivo, el programa te pedirá el nombre de los dos ficheros, abriéndose así ambos en modo lectura para poder trabajar con sus vectores correspondientes .
+Una vez introducidos correctamente, se generará un nuevo menú a partir de una estructura donde el navegante podrá deliberar desde la media, el máximo valor y la mediana de cada parámetro de cada archivo individualmente (esto funciona exactamente igual que la opción ‘1’ explicada anteriormente), hasta la media y el máximo valor de los dos ficheros. En esta última opción compara las dos estadísticas calculadas anteriormente y almacenadas como vector, y determina cuál de las dos constan de un valor superior.
+
+Al volver al inicio del programa, también existe una opción para crear el fichero (‘c’) en caso de no haber sido éste creado previamente. Donde se pedirán las mismas condiciones que en la opción ‘a’ para crear el nombre del documento. Además se pedirán el número de fuentes a añadir para ese barrio y se generará un bucle a partir de este dato para poder así completar los valores de cada parámetro por fuente. Por último, se imprimirá el fichero creado para comprobar los valores introducidos por el usuario.
+
+Finalmente, la cuarta opción del inicio (‘d’), se trata de un menú que se va a ir repitiendo constantemente hasta que el usuario introduzca la opción ‘c’ que es la opción que devuelve al usuario a la página de entrada. Consiste en un menú meramente informativo, donde se podrá consultar en caso de elegir la primera opción (‘a’), el nombre que deben de tener los archivos para que se ejecute el fichero correctamente, y un segundo apartado (‘b’) donde explica como funcionan los archivos creados.
+
+
