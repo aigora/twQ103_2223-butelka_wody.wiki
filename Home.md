@@ -50,7 +50,7 @@ Tras escoger alguna de las opciones, se preguntará a cuál de los datos almacen
 
  A continuación, se borrará la pantalla y se imprimirá lo pedido como se observa en la siguiente imagen.
 
-//IMAGEN 
+![Media pH](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Media%20pH.png)
 
 Si la opción del menú principal ha sido 'c'. Se pregunta al usuario como pretende llamar a la nueva tabla de fuentes que quiera crear. Pide el año, el mes, el nombre y el número de fuentes que tiene el barrio. Después el programa te pide los datos de cada fuente: el pH, la conductividad, la turbidez y los coliformes. Cuando se termina de introducir la información de una fuente pasa a la siguiente hasta que se terminan de introducir los datos y el programa te imprime la tabla con avisos sobre el pH si no cumple unas condiciones estándar.
 
