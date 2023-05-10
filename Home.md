@@ -1,6 +1,5 @@
 # Bulteka Wody
 
-//Poner aquí el logo
 ![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/6d82f0b05603b7d7c26ef1eee18874309d68edff/logo.png)
 
 Bienvenida a la wiki de Butelka Wody, un programa que trabaja con archivos .csv de las fuentes de Madrid con una serie de parámetros. Estos archivos se pueden imprimir en pantalla, se puede realizar una serie de operaciones estadísticas y se pueden crear nuevos. En caso de haber datos de pH que hagan que el agua no sea consumible, se notificará en la impresión de la tabla.
