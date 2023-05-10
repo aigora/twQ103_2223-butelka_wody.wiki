@@ -74,7 +74,7 @@ Si el usuario escoge la opción 'e', se borrará la pantalla y se imprime en pan
 
 ## Diagrama de flujo
 
-![BUTELKA WODY](images/BUTELKA WODY.png)
+![BUTELKA WODY](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/BUTELKA%20WODY.png)
 
 ## Descripción de la programación
 
