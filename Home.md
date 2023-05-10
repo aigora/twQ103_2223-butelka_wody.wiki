@@ -13,10 +13,6 @@ Bienvenida a la wiki de Butelka Wody, un programa que trabaja con archivos .csv 
   > * Cálculo de la mediana.
 * Cálculo de media y valor máximo de un vector.
 
-## Diagrama de flujo
-
-//Poner el diagrama de flujo
-
 ## Modo de uso 
 Al comenzar el programa, el usuario se encontrará con el siguiente menú de cinco opciones:
 
@@ -76,9 +72,15 @@ Si el usuario escoge la opción 'e', se borrará la pantalla y se imprime en pan
 
 ![Salir](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Salir.png)
 
+## Diagrama de flujo
+
+//Poner el diagrama de flujo
+
 ## Descripción de la programación
 
-Entrando al programa, se crea con una estructura el logotipo de la marca junto con un menú de inicio, donde el usuario podrá elegir entre cinco posibles opciones.
+Entrando al programa, se utiliza una función para imprimir el logotipo de la marca junto con un menú de inicio, se pide al usuario elegir entre cinco posibles opciones. El menú está metido en un bucle que repite la pregunta si la opción escogida no es una de la ofertadas.
+
+//IMAGEN
 
 En primer lugar, el programa te da la opción de poder ver el fichero ya previamente creado, para ello se le pedirá al usuario el año, mes y barrio. En el momento en el que el fichero no tenga esa estructura como nombre, saltará un aviso de que no se ha podido abrir y nuevamente te volverá a llevar el programa a la página de inicio para que lo vuelvas a intentar. Si todo está bien introducido, el programa imprimirá los datos para ver con qué parámetros estamos trabajando. 
 
