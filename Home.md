@@ -78,9 +78,10 @@ Si el usuario escoge la opción 'e', se borrará la pantalla y se imprime en pan
 
 ## Descripción de la programación
 
-Entrando al programa, se utiliza una función para imprimir el logotipo de la marca junto con un menú de inicio, se pide al usuario elegir entre cinco posibles opciones. El menú está metido en un bucle que repite la pregunta si la opción escogida no es una de la ofertadas.
+### Función menú
+Entrando al programa, se utiliza una función para imprimir el logotipo de la marca junto con un menú de inicio, se pide al usuario elegir entre cinco posibles opciones. El menú está metido en un bucle que repite la pregunta si la opción escogida no es una de la ofertadas. La elección se devuelve a la función main, en la que se trata la información con un switch-case.
 
-//IMAGEN
+![Menú inicio progra](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Men%C3%BA%20inicio%20progra.png)
 
 En primer lugar, el programa te da la opción de poder ver el fichero ya previamente creado, para ello se le pedirá al usuario el año, mes y barrio. En el momento en el que el fichero no tenga esa estructura como nombre, saltará un aviso de que no se ha podido abrir y nuevamente te volverá a llevar el programa a la página de inicio para que lo vuelvas a intentar. Si todo está bien introducido, el programa imprimirá los datos para ver con qué parámetros estamos trabajando. 
 
