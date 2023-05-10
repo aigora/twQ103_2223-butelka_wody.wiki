@@ -22,6 +22,8 @@ Al comenzar el programa, el usuario se encontrará con el siguiente menú de cin
 
 ![Menú inicial](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Men%C3%BA%20de%20inicio.png)
 
+### Opción 'a'
+
 Si escoge la opción 'a', se le preguntará al usuario el nombre del archivo que pretende imprimir. Con avisos si el pH no cumple con unas condiciones. 
 
 ![Pedir nombre archivo](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Pedir%20nombre%20archivo.png)
@@ -31,6 +33,8 @@ A continuación, se borra la pantalla y se imprime el nombre de dicho archivo y 
 ![Imprimir tabla creada](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Imprimir%20tabla.png)
 
 En cuanto el usuario toca una tecla, es redirigido al menú inicial de nuevo.
+
+### Opción 'b'
 
 Si escoge la opción 'b', se pregunta al usuario el número de tablas que quiere comparar y posteriormente el nombre del fichero o los ficheros.
 
@@ -46,17 +50,25 @@ Por el contrario, si ha escogido solo una tabla se ofrece las siguientes opcione
 
 Tras escoger alguna de las opciones, se preguntará a cuál de los datos almacenados se quiere realizar lo pedido anteriormente (media, mediana, valor máximo, etc.).
 
-//IMAGEN
+![Menú estadísticas entero](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Men%C3%BA%20estad%C3%ADsticas%20entero.png)
 
  A continuación, se borrará la pantalla y se imprimirá lo pedido como se observa en la siguiente imagen.
 
 ![Media pH](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Media%20pH.png)
+
+### Opción 'c'
 
 Si la opción del menú principal ha sido 'c'. Se pregunta al usuario como pretende llamar a la nueva tabla de fuentes que quiera crear. Pide el año, el mes, el nombre y el número de fuentes que tiene el barrio. Después el programa te pide los datos de cada fuente: el pH, la conductividad, la turbidez y los coliformes. Cuando se termina de introducir la información de una fuente pasa a la siguiente hasta que se terminan de introducir los datos y el programa te imprime la tabla con avisos sobre el pH si no cumple unas condiciones estándar.
 
 ![Crear tabla](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Crear%20tabla.png)
 
 Cuando se termina de introducir la información de una fuente pasa a la siguiente hasta que se terminan de introducir los datos y el programa te imprime la tabla.
+
+### Opción 'd'
+
+En caso de elegir la opción 'd' del menú principal, se imprimirá un pequeño menú de instrucciones. Las opciones 'a' y 'b' de este menú imprimirán en pantalla lo pedido. Si el usuario escoge la opción 'c', se volverá al menú de inicio.
+
+//IMAGEN
 
 ## Descripción de la programación
 
