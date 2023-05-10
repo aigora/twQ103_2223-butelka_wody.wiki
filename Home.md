@@ -22,13 +22,13 @@ Al comenzar el programa, el usuario se encontrará con el siguiente menú de cin
 
 ![Menú inicial](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Men%C3%BA%20de%20inicio.png)
 
-Si escoge la opción 'a', se le preguntará al usuario el nombre del archivo que pretende imprimir. 
+Si escoge la opción 'a', se le preguntará al usuario el nombre del archivo que pretende imprimir. Con avisos si el pH no cumple con unas condiciones. 
 
 ![Pedir nombre archivo](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Pedir%20nombre%20archivo.png)
 
-A continuación, se borra la pantalla y se imprime el nombre de dicho archivo y el propio archivo en forma de tabla. La pantalla queda pausada para que el usuario pueda leer la tabla.
+A continuación, se borra la pantalla y se imprime el nombre de dicho archivo y el propio archivo en forma de tabla. La pantalla queda pausada para que el usuario pueda leer la tabla. Con avisos si el pH no cumple con unas determinada condiciones. 
 
-![Imprimir archivo](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Imprimir%20archivo.png)
+![Imprimir tabla creada](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Imprimir%20tabla%20creada.png)
 
 En cuanto el usuario toca una tecla, es redirigido al menú inicial de nuevo.
 
@@ -49,9 +49,7 @@ Si la opción del menú principal ha sido 'c'. Se pregunta al usuario como prete
 
 ![Crear tabla](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Crear%20tabla.png)
 
-Cuando se termina de introducir la información de una fuente pasa a la siguiente hasta que se terminan de introducir los datos y el programa te imprime la tabla con avisos sobre el pH si no cumple unas condiciones estándar.
-
-![Imprimir tabla creada](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Imprimir%20tabla%20creada.png)
+Cuando se termina de introducir la información de una fuente pasa a la siguiente hasta que se terminan de introducir los datos y el programa te imprime la tabla.
 
 ## Descripción de la programación
 
