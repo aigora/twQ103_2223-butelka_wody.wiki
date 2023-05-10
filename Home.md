@@ -74,7 +74,7 @@ Si el usuario escoge la opción 'e', se borrará la pantalla y se imprime en pan
 
 ## Diagrama de flujo
 
-![](images/BUTELKA WODY.png)
+![BUTELKA WODY](images/BUTELKA WODY.png)
 
 ## Descripción de la programación
 
