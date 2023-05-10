@@ -28,7 +28,7 @@ Si escoge la opción 'a', se le preguntará al usuario el nombre del archivo que
 
 A continuación, se borra la pantalla y se imprime el nombre de dicho archivo y el propio archivo en forma de tabla. La pantalla queda pausada para que el usuario pueda leer la tabla. Con avisos si el pH no cumple con unas determinada condiciones. 
 
-![Imprimir tabla creada](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Imprimir%20tabla%20creada.png)
+![Imprimir tabla creada](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Imprimir%20tabla.png)
 
 En cuanto el usuario toca una tecla, es redirigido al menú inicial de nuevo.
 
