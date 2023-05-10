@@ -74,7 +74,7 @@ En caso de elegir la opción 'd' del menú principal, se imprimirá un pequeño 
 
 Si el usuario escoge la opción 'e', se borrará la pantalla y se imprime en pantalla '¡Nos vemos!'. En cuanto el usuario presione cualquier tecla, el programa se cierra.
 
-
+![Salir](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Salir.png)
 
 ## Descripción de la programación
 
