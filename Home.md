@@ -85,9 +85,9 @@ Entrando al programa, se utiliza una función para imprimir el logotipo de la ma
 
 ### Función nomcsv
 
-En primer lugar, el programa te da la opción de poder ver el fichero ya previamente creado, para ello se le pedirá al usuario el año, mes y barrio. En el año y mes se mete una función contador 'nChar', para asegurar que el nombre es correcto. El lugar debe estar iniciado por una letra mayúscula por el mismo motivo.
+En primer lugar, el programa te da la opción de poder ver el fichero ya previamente creado, para ello se le pedirá al usuario el año, mes y barrio. En el año y mes se mete una función contador 'nChar', para asegurar que el nombre es correcto. El lugar debe estar iniciado por una letra mayúscula por el mismo motivo. Al devolver el nombre del csv a la main, si el fichero no existe, saltará un aviso de que no se ha podido abrir y llevará al usuario al menú principal de nuevo. Si todo está bien introducido, el programa continuará funcionando. 
 
-Al devolver el nombre del csv a la main, si el fichero no existe, saltará un aviso de que no se ha podido abrir y llevará al usuario al menú principal de nuevo. Si todo está bien introducido, el programa imprimirá los datos para ver con qué parámetros estamos trabajando. 
+![Comprobar que el archivo existe](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/comprobar%20archivo%20existe.png)
 
 Además de eso, el programa a la hora de leer el fichero e imprimirlo detectará si tiene un pH muy bajo o muy alto (a partir de la media de ese parámetro que habrá sido previamente almacenada en un vector), para que salte un aviso en esos casos como consejo para solucionar dicho problema en el barrio.
 
