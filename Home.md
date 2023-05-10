@@ -32,5 +32,18 @@ A continuación, se borra la pantalla y se imprime el nombre de dicho archivo y 
 
 En cuanto el usuario toca una tecla, es redirigido al menú inicial de nuevo.
 
+Si escoge la opción 'b', se pregunta al usuario el número de tablas que quiere comparar y posteriormente el nombre del fichero o los ficheros.
+
+![Comparar tablas](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Comparar%20tablas.png)
+
+Luego, imprime las opciones estadísticas del programa.
+
+Si la opción del usuario había sido dos tablas.
+
+![Comparar dos tablas](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Comparar%20dos%20tablas.png)
+
+Por el contrario, si ha escogido solo una tabla se ofrece las siguientes opciones.
+![Comparar una tabla](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/Comparar%20una%20tabla.png)
+
 ## Descripción de la programación
 
