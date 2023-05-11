@@ -89,23 +89,70 @@ En primer lugar, el programa te da la opción de poder ver el fichero ya previam
 
 ![Comprobar que el archivo existe](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/comprobar%20archivo%20existe.png)
 
-Además de eso, el programa a la hora de leer el fichero e imprimirlo detectará si tiene un pH muy bajo o muy alto (a partir de la media de ese parámetro que habrá sido previamente almacenada en un vector), para que salte un aviso en esos casos como consejo para solucionar dicho problema en el barrio.
+### Función ImprimirFichero
 
-Cuando escoges la opción de elegir cuantas tablas deseas comparar, si la opción elegida es ‘1’, el programa ejecutará una serie de estructuras, en donde se pedirá el nombre del fichero creado (es decir, el año, mes y barrio). 
+Cuando se solicite imprimir el fichero, el programa lo hace y detecta si alguna de las fuentes tiene un pH muy bajo o muy alto (a partir de los datos almacenados en el vector); si es así, salta un aviso, que queda impreso al final de la fila
 
-Una vez introducidos estos datos, se abrirá el fichero, y volverá a ejecutarse una nueva estructura de menú, en la que aparecerán distintas opciones a elegir (media, mediana, máximo valor, entre otras…). El switch case intervendrá aquí para que se lleven a cabo cualquiera de las opciones.
+![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/imprimirficheroprogra1.png)
 
-Si la opción a consultar es la ‘a’, se realizará la media a partir de la estructura creada, y nuevamente se volverá a abrir un nuevo menú para consultar la media de los diferentes parámetros. Si se desea saber otra media, el programa le llevará nuevamente al inicio para volver a consultar así otras estadísticas.
+Al final de la tabla, se imprime un consejo para solucionar dicho problema.
 
-Si la elección ha sido ‘b’ o ‘c’ tendrá la misma estructura que ‘a’, es decir, se desempeñará la estructura de o bien calcular el valor máximo o la mediana, para después proceder a abrirse un nuevo menú para saber el valor del parámetro deseado.
+![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/imprimirficheroprogra2.png)
 
-Si resulta ser la ‘d’ o la ‘e’, el programa ordenará el vector del parámetro preferido según desee el usuario (de mayor a menor o de menor a mayor). Para ello el programa vuelve a recurrir a una estructura (que ordena los parámetros según el orden que ha sido seleccionado), donde el switch case intervendrá para que se imprima una cosa u otra según la decisión del usuario.
+### Función CreaFichero
 
-Si en lugar de pedir las estadísticas con una sola tabla, se selecciona la opción de que las compare con un segundo archivo, el programa te pedirá el nombre de los dos ficheros, abriéndose así ambos en modo lectura para poder trabajar con sus vectores correspondientes .
-Una vez introducidos correctamente, se generará un nuevo menú a partir de una estructura donde el navegante podrá deliberar desde la media, el máximo valor y la mediana de cada parámetro de cada archivo individualmente (esto funciona exactamente igual que la opción ‘1’ explicada anteriormente), hasta la media y el máximo valor de los dos ficheros. En esta última opción compara las dos estadísticas calculadas anteriormente y almacenadas como vector, y determina cuál de las dos constan de un valor superior.
+La función se ejecuta tras pedir el nombre del fichero, cuando se escoge la opción ’c’ del menú inicial. Se abre el archivo en formato escribir y crear, se pide el número de fuentes que tiene el barrio, número que se usa para, con ayuda de la función malloc y un puntero, dar tamaño a la estructura en la que guardar los datos y, posteriormente imprimirlos sobre el archivo .csv. 
 
-Al volver al inicio del programa, también existe una opción para crear el fichero (‘c’) en caso de no haber sido éste creado previamente. Donde se pedirán las mismas condiciones que en la opción ‘a’ para crear el nombre del documento. Además se pedirán el número de fuentes a añadir para ese barrio y se generará un bucle a partir de este dato para poder así completar los valores de cada parámetro por fuente. Por último, se imprimirá el fichero creado para comprobar los valores introducidos por el usuario.
+![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/creaficheroprogra.png)
 
-Finalmente, la cuarta opción del inicio (‘d’), se trata de un menú que se va a ir repitiendo constantemente hasta que el usuario introduzca la opción ‘c’ que es la opción que devuelve al usuario a la página de entrada. Consiste en un menú meramente informativo, donde se podrá consultar en caso de elegir la primera opción (‘a’), el nombre que deben de tener los archivos para que se ejecute el fichero correctamente, y un segundo apartado (‘b’) donde explica como funcionan los archivos creados.
+Por último, se cierra el archivo.
 
+### Función Instrucciones
 
+Se ejecuta la función si se escoge la opción ‘d’ en el menú. Imprime un menú de posibles dudas. El menú está metido en un bucle que repite la pregunta si la opción escogida no es la opción ‘c’, salir. No devuelve nada a la main.
+
+### Función csvAEstructura
+
+En esta función se hace uso de fgetc, que devuelve el caracter o EOF para indicar error o final de archivo. 
+
+![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/csvAEstructura1.png)
+
+Se clasifican los datos devueltos y se meten en una estructura auxiliar, formada por vectores de tipo char. Una vez llegado al EOF, se cierra este bucle y se abre el siguiente en el que se copian los datos a la estructura fuente, para ello se hace uso de las funciones strcpy (copia una cadena char de un nombre a otro), atoi (pasa un char a int) y atof (pasa un char a float).
+
+![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/csvAEstructura2.png)
+
+### Funciones MenuEstadisticas y MenuEstadisticas2
+
+Las funciones se ejecutan cuando el usuario elige el número de tablas que quiere comparar, tras ejecutar una serie de funciones anteriormente. Se imprimirán las opciones a escoger y devolverán a la main los parámetros escogidos.
+
+### Función MediaVector
+
+Para ejecutar esta función se necesita el número de filas, el puntero a la estructura y el parámetro escogido en MenuEstadisticas o MenuEstadisticas2. Abre un switch-case en función del parámetro, inicia un sumatorio del vector escogido por el usuario.
+
+![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/MediaVector1.png)
+
+Al final, divide el sumatorio entre el número de fuentes, para calcular la media. Devuelve a la main la media calculada.
+
+![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/MediaVector2.png)
+
+### Funciones OrdenarVectormM y OrdenarVectorMm
+
+Para ejecutar esta función se necesita el número de filas, el puntero a la estructura y el parámetro escogido en MenuEstadisticas o MenuEstadisticas2. Abre un switch-case en función del parámetro, e inicia dos bucles para ordenar el vector como se haya solicitado.
+
+![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/OrdenarVectormM.png)
+
+De menor a mayor
+
+![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/OrdenarVectorMmprogra.png)
+
+De mayor a menor
+
+### Función MedianaVector
+
+Para ejecutar esta función se necesita el número de filas, el puntero a la estructura y el parámetro escogido en MenuEstadisticas o MenuEstadisticas2. Trabaja una vez está ordenado el vector. Abre un switch-case en función del parámetro, establece si el número de fuentes es par o impar y procede a calcular la mediana.
+
+![](https://github.com/aigora/twQ103_2223-butelka_wody/blob/master/images/MedianaProgra.png)
+
+### Funciones nChar y nFil
+
+Funciones contador, la primera cuenta caracteres, la segunda cuenta filas en archivo .csv. Ambas devuelven el contador a la función main.
